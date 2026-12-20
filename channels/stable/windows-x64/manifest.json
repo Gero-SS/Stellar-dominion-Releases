@@ -3,8 +3,8 @@
   "product": "stellar-dominion",
   "channel": "stable",
   "platform": "windows-x64",
-  "version": "v1.0.6",
-  "generatedAt": "2026-05-19T10:35:08.626Z",
+  "version": "v1.0.7",
+  "generatedAt": "2026-12-20T09:08:30.156Z",
   "files": [
     {
       "path": "README.txt",
@@ -2563,24 +2563,24 @@
     },
     {
       "path": "libcurl.dll",
-      "size": 709632,
-      "sha256": "9d72f581d36dbb9460c065718c3d2f73625785cec7d75a6c0bbd549a39e23d32",
+      "size": 781312,
+      "sha256": "2b4b2d8ff45b1c8d9f678e6eb175b68539cb6582b177f30bfd5e61a3abec9af1",
       "url": "https://raw.githubusercontent.com/Gero-SS/Stellar-dominion-Releases/main/channels/stable/windows-x64/files/libcurl.dll",
       "executable": false
     },
     {
-      "path": "stellar-dominion.exe",
-      "size": 2859008,
-      "sha256": "36db2ff4422b77941eb22632b1f62db10516570f7088e43efd96b4e073c0f560",
-      "url": "https://raw.githubusercontent.com/Gero-SS/Stellar-dominion-Releases/main/channels/stable/windows-x64/files/stellar-dominion.exe",
-      "executable": true
+      "path": "libz.dll",
+      "size": 91648,
+      "sha256": "0416fcd3b9eb15c5e288aa2cdeaf7005b49765189701cca498f08ac2d0e64b3c",
+      "url": "https://raw.githubusercontent.com/Gero-SS/Stellar-dominion-Releases/main/channels/stable/windows-x64/files/libz.dll",
+      "executable": false
     },
     {
-      "path": "z.dll",
-      "size": 91136,
-      "sha256": "cf10e59321ddef2b8f591e4dd8934050f95c683655281f5944152ef7130c5efd",
-      "url": "https://raw.githubusercontent.com/Gero-SS/Stellar-dominion-Releases/main/channels/stable/windows-x64/files/z.dll",
-      "executable": false
+      "path": "stellar-dominion.exe",
+      "size": 2859520,
+      "sha256": "02660daa99759c2b9e70978368b04648a19b9bd392075b73229c35b8aad631ee",
+      "url": "https://raw.githubusercontent.com/Gero-SS/Stellar-dominion-Releases/main/channels/stable/windows-x64/files/stellar-dominion.exe",
+      "executable": true
     }
   ],
   "deleted": []
