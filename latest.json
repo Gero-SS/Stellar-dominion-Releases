@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "stellar-dominion",
   "channel": "stable",
-  "version": "v1.0.7",
-  "generatedAt": "2026-12-20T09:09:17.122Z",
+  "version": "v1.0.8",
+  "generatedAt": "2026-12-21T09:15:56.328Z",
   "platforms": {
     "linux-x64": {
       "manifestUrl": "https://raw.githubusercontent.com/Gero-SS/Stellar-dominion-Releases/main/channels/stable/linux-x64/manifest.json",
-      "packageUrl": "https://github.com/Gero-SS/Stellar-dominion-Releases/releases/download/v1.0.7/stellar-dominion-linux-x64.tar.gz"
+      "packageUrl": "https://github.com/Gero-SS/Stellar-dominion-Releases/releases/download/v1.0.8/stellar-dominion-linux-x64.tar.gz"
     },
     "windows-x64": {
       "manifestUrl": "https://raw.githubusercontent.com/Gero-SS/Stellar-dominion-Releases/main/channels/stable/windows-x64/manifest.json",
-      "packageUrl": "https://github.com/Gero-SS/Stellar-dominion-Releases/releases/download/v1.0.7/stellar-dominion-windows-x64.zip"
+      "packageUrl": "https://github.com/Gero-SS/Stellar-dominion-Releases/releases/download/v1.0.8/stellar-dominion-windows-x64.zip"
     },
     "android-arm64": {
-      "packageUrl": "https://github.com/Gero-SS/Stellar-dominion-Releases/releases/download/v1.0.7/stellar-dominion-android-arm64.apk"
+      "packageUrl": "https://github.com/Gero-SS/Stellar-dominion-Releases/releases/download/v1.0.8/stellar-dominion-android-arm64.apk"
     }
   }
 }
